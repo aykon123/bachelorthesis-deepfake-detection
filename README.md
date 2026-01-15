@@ -49,7 +49,7 @@ jupyter notebook
 
 ## 2) Datasets (Download Links)
 
-This project uses one main dataset (train/test split) and *hree external datasets for cross-dataset evaluation. Due to the datasets size they can't be uploaded to github. Therefore I will provide the download links below.
+This project uses one main dataset (train/test split) and three external datasets for cross-dataset evaluation. Due to the datasets size they can't be uploaded to github. Therefore I will provide the download links below.
 
 ### 2.1 Main dataset: DeepDetect-2025
 - Download: https://www.kaggle.com/datasets/ayushmandatta1/deepdetect-2025  
