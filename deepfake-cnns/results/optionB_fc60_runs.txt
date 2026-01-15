@@ -1,0 +1,22 @@
+Option B (Two-Stream) - 5 runs (fixed 8 epochs, no validation, use_log=False, fc1=60)
+
+Run 1 (seed=0) | use_log=False | fc1=60
+  Test: acc=0.7939, prec=0.9341, rec=0.6515, f1=0.7676, auc=0.8960
+  Test CM: [[TN=9876, FP=523], [FN=3965, TP=7412]]
+
+Run 2 (seed=1) | use_log=False | fc1=60
+  Test: acc=0.7630, prec=0.8734, rec=0.6389, f1=0.7380, auc=0.8545
+  Test CM: [[TN=9345, FP=1054], [FN=4108, TP=7269]]
+
+Run 3 (seed=2) | use_log=False | fc1=60
+  Test: acc=0.8647, prec=0.8994, rec=0.8344, f1=0.8657, auc=0.9256
+  Test CM: [[TN=9337, FP=1062], [FN=1884, TP=9493]]
+
+Run 4 (seed=3) | use_log=False | fc1=60
+  Test: acc=0.8132, prec=0.9394, rec=0.6868, f1=0.7935, auc=0.9195
+  Test CM: [[TN=9895, FP=504], [FN=3563, TP=7814]]
+
+Run 5 (seed=4) | use_log=False | fc1=60
+  Test: acc=0.8258, prec=0.9318, rec=0.7192, f1=0.8118, auc=0.9075
+  Test CM: [[TN=9800, FP=599], [FN=3195, TP=8182]]
+

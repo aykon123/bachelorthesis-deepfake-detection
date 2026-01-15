@@ -1,0 +1,22 @@
+Baseline CNN - 5 runs (fixed 8 epochs, test evaluation)
+
+Run 1 (seed=0)
+  Test: acc=0.8678, prec=0.9326, rec=0.8051, f1=0.8642, auc=0.9309
+  Test CM: [[TN=9737, FP=662], [FN=2217, TP=9160]]
+
+Run 2 (seed=1)
+  Test: acc=0.7342, prec=0.8967, rec=0.5553, f1=0.6859, auc=0.8420
+  Test CM: [[TN=9671, FP=728], [FN=5059, TP=6318]]
+
+Run 3 (seed=2)
+  Test: acc=0.8373, prec=0.8982, rec=0.7767, f1=0.8330, auc=0.9140
+  Test CM: [[TN=9398, FP=1001], [FN=2541, TP=8836]]
+
+Run 4 (seed=3)
+  Test: acc=0.8029, prec=0.9276, rec=0.6754, f1=0.7816, auc=0.8887
+  Test CM: [[TN=9799, FP=600], [FN=3693, TP=7684]]
+
+Run 5 (seed=4)
+  Test: acc=0.7673, prec=0.8927, rec=0.6304, f1=0.7390, auc=0.8128
+  Test CM: [[TN=9537, FP=862], [FN=4205, TP=7172]]
+

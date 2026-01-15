@@ -1,0 +1,22 @@
+Option A (Early Fusion) - 5 runs
+
+Run 1 (seed=0) | use_log=False
+  Test: acc=0.8043, prec=0.9099, rec=0.6942, f1=0.7876, auc=0.8560
+  Test CM: [[TN=9617, FP=782], [FN=3479, TP=7898]]
+
+Run 2 (seed=1) | use_log=False
+  Test: acc=0.7339, prec=0.8775, rec=0.5704, f1=0.6913, auc=0.8606
+  Test CM: [[TN=9493, FP=906], [FN=4888, TP=6489]]
+
+Run 3 (seed=2) | use_log=False
+  Test: acc=0.8438, prec=0.9216, rec=0.7663, f1=0.8368, auc=0.9212
+  Test CM: [[TN=9657, FP=742], [FN=2659, TP=8718]]
+
+Run 4 (seed=3) | use_log=False
+  Test: acc=0.7325, prec=0.8594, rec=0.5834, f1=0.6950, auc=0.7845
+  Test CM: [[TN=9313, FP=1086], [FN=4740, TP=6637]]
+
+Run 5 (seed=4) | use_log=False
+  Test: acc=0.7100, prec=0.8888, rec=0.5085, f1=0.6469, auc=0.7684
+  Test CM: [[TN=9675, FP=724], [FN=5592, TP=5785]]
+
