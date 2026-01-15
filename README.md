@@ -46,6 +46,7 @@ pip install numpy pandas matplotlib scikit-learn pillow
 ```bash
 jupyter notebook
 ```
+If you only wish to see the code, and not be able to run it, you can ignore the following steps.
 
 ## 2) Datasets (Download Links)
 
